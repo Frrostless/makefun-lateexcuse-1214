@@ -1,7 +1,7 @@
 import os
 
-# Late excuse entry, version 2: one line, 160 characters or fewer.
-ENTRY = "My sister called at 8:12 to ask if her dress looked blue; by 8:50 three relatives had voted and I had missed my bus."
+# Late excuse entry, version 3: one line, 160 characters or fewer.
+ENTRY = "I read my boss's \"no rush\" text at 8:20 and spent thirty minutes deciding whether it was a trap; it was."
 
 assert 1 <= len(ENTRY) <= 160, len(ENTRY)
 
